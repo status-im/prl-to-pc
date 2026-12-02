@@ -1,0 +1,14 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6Protobuf
+Description: Qt6Protobuf module
+Version: 6.12.1
+Libs: -F${libdir} -framework QtProtobuf -framework QtCore
+Cflags: -F${libdir} -I${includedir} -I${libdir}/QtProtobuf.framework/Headers -DQT_PROTOBUF_LIB
+Requires: Qt6Core

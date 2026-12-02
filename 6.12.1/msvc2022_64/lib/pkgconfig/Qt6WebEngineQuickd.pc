@@ -1,0 +1,13 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6WebEngineQuickd
+Description: Qt6WebEngineQuickd module
+Version: 6.140.0
+Libs: -L${libdir} -lQt6WebEngineQuickd
+Cflags: -I${includedir} -I${includedir}/QtWebEngineQuickd -DQT_WEBENGINEQUICKD_LIB

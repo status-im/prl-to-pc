@@ -1,0 +1,14 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6GrpcQuick
+Description: Qt6GrpcQuick module
+Version: 6.12.1
+Libs: -F${libdir} -framework QtGrpcQuick -framework QtQuick -framework QtCore -framework QtGrpc -framework QtQmlNetwork
+Cflags: -F${libdir} -I${includedir} -I${libdir}/QtGrpcQuick.framework/Headers -DQT_GRPCQUICK_LIB
+Requires: Qt6Quick Qt6Core Qt6Grpc Qt6QmlNetwork

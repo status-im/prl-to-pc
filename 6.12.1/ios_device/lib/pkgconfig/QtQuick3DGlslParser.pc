@@ -1,0 +1,13 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: QtQuick3DGlslParser
+Description: QtQuick3DGlslParser module
+Version: 6.12.1
+Libs: -L${libdir} -lQtQuick3DGlslParser -F${libdir} -framework QtCore -lz -framework IOKit -framework CoreFoundation -framework Foundation -framework UniformTypeIdentifiers -lm -lQt6BundledPcre2 -framework MobileCoreServices -framework UIKit
+Cflags: -I${includedir} -I${includedir}/QtQuick3DGlslParser -DQT_QUICK3DGLSLPARSER_LIB

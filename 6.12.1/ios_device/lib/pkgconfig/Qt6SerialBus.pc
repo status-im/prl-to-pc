@@ -1,0 +1,14 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6SerialBus
+Description: Qt6SerialBus module
+Version: 6.12.1
+Libs: -F${libdir} -framework QtSerialBus -framework QtCore -framework QtNetwork
+Cflags: -F${libdir} -I${includedir} -I${libdir}/QtSerialBus.framework/Headers -DQT_SERIALBUS_LIB
+Requires: Qt6Core Qt6Network

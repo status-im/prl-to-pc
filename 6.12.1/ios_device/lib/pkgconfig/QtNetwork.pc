@@ -1,0 +1,13 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: QtNetwork
+Description: QtNetwork module
+Version: 6.12.1
+Libs: -L${libdir} -lQtNetwork -F${libdir} -framework QtCore -framework IOKit -framework Foundation -framework UniformTypeIdentifiers -lm -lQt6BundledPcre2 -framework MobileCoreServices -framework UIKit -framework CoreFoundation -framework Security -lz -framework CFNetwork -lresolv -framework Network
+Cflags: -I${includedir} -I${includedir}/QtNetwork -DQT_NETWORK_LIB

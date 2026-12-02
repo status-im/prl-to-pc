@@ -1,0 +1,13 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6QmlPreviewd
+Description: Qt6QmlPreviewd module
+Version: 6.12.1
+Libs: -L${libdir} -lQt6QmlPreviewd ${libdir}/Qt6Qmld.lib ${libdir}/Qt6Networkd.lib ${libdir}/Qt6Cored.lib -lmpr -luserenv -lws2_32 -lshell32
+Cflags: -I${includedir} -I${includedir}/QtQmlPreviewd -DQT_QMLPREVIEWD_LIB

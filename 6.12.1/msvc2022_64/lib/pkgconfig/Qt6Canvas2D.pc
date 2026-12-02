@@ -1,0 +1,13 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6Canvas2D
+Description: Qt6Canvas2D module
+Version: 6.12.1
+Libs: -L${libdir} -lQt6Canvas2D
+Cflags: -I${includedir} -I${includedir}/QtCanvas2D -DQT_CANVAS2D_LIB

@@ -1,0 +1,14 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6PdfWidgets
+Description: Qt6PdfWidgets module
+Version: 6.12.1
+Libs: -F${libdir} -framework QtPdfWidgets -framework QtCore -framework QtGui -framework QtPdf -framework QtWidgets
+Cflags: -F${libdir} -I${includedir} -I${libdir}/QtPdfWidgets.framework/Headers -DQT_PDFWIDGETS_LIB
+Requires: Qt6Core Qt6Gui Qt6Pdf Qt6Widgets

@@ -1,0 +1,14 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6TaskTree_arm64-v8a
+Description: Qt6TaskTree_arm64-v8a module
+Version: 6.12.1
+Libs: -L${libdir} -lQt6TaskTree_arm64-v8a -lQt6Concurrent_arm64-v8a -lQt6Network_arm64-v8a -lQt6Core_arm64-v8a -llog -pthread
+Cflags: -I${includedir} -I${includedir}/QtTaskTree -DQT_TASKTREE_LIB
+Requires: Qt6Concurrent_arm64-v8a Qt6Network_arm64-v8a Qt6Core_arm64-v8a

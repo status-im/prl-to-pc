@@ -1,0 +1,14 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6RemoteObjects
+Description: Qt6RemoteObjects module
+Version: 6.12.1
+Libs: -L${libdir} -lQt6RemoteObjects
+Cflags: -I${includedir} -I${includedir}/QtRemoteObjects -DQT_REMOTEOBJECTS_LIB
+Requires: Qt6Core Qt6Network

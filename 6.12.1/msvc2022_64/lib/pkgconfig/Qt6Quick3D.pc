@@ -1,0 +1,14 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6Quick3D
+Description: Qt6Quick3D module
+Version: 6.12.1
+Libs: -L${libdir} -lQt6Quick3D
+Cflags: -I${includedir} -I${includedir}/QtQuick3D -DQT_QUICK3D_LIB
+Requires: Qt6Core Qt6Gui Qt6Qml Qt6Quick Qt6Quick3DRuntimeRender

@@ -1,0 +1,14 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6Pdf
+Description: Qt6Pdf module
+Version: 6.12.1
+Libs: -F${libdir} -framework QtPdf -framework QtCore -framework QtGui -framework QtNetwork
+Cflags: -F${libdir} -I${includedir} -I${libdir}/QtPdf.framework/Headers -DQT_PDF_LIB
+Requires: Qt6Core Qt6Gui Qt6Network

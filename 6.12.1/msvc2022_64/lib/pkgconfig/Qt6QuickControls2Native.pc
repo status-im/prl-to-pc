@@ -1,0 +1,14 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6QuickControls2Native
+Description: Qt6QuickControls2Native module
+Version: 6.12.1
+Libs: -L${libdir} -lQt6QuickControls2Native
+Cflags: -I${includedir} -I${includedir}/QtQuickControls2Native -DQT_QUICKCONTROLS2NATIVE_LIB
+Requires: Qt6QuickControls2Windows

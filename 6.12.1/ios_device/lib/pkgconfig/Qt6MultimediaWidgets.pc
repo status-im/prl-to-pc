@@ -1,0 +1,14 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6MultimediaWidgets
+Description: Qt6MultimediaWidgets module
+Version: 6.12.1
+Libs: -F${libdir} -framework QtMultimediaWidgets -framework QtCore -framework QtGui -framework QtMultimedia -framework QtWidgets
+Cflags: -F${libdir} -I${includedir} -I${libdir}/QtMultimediaWidgets.framework/Headers -DQT_MULTIMEDIAWIDGETS_LIB
+Requires: Qt6Core Qt6Gui Qt6Multimedia Qt6Widgets

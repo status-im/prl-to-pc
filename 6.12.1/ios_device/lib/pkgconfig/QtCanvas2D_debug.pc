@@ -1,0 +1,14 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: QtCanvas2D_debug
+Description: QtCanvas2D_debug module
+Version: 6.12.1
+Libs: -L${libdir} -lQtCanvas2D_debug ${prefix}/qml/QtCanvas2D/objects-Debug/Canvas2DPrivate_resources_1/.qt/rcc/qrc_qmake_QtCanvas2D_init.cpp.o ${prefix}/lib/objects-Debug/CanvasPainter_resources_1/.qt/rcc/qrc_qcshaders_init.cpp.o ${prefix}/lib/objects-Debug/CanvasPainter_resources_2/.qt/rcc/qrc_qcshaders_v_custommatrix_init.cpp.o ${prefix}/lib/objects-Debug/CanvasPainter_resources_3/.qt/rcc/qrc_qcshaders_t_init.cpp.o ${prefix}/lib/objects-Debug/CanvasPainter_resources_4/.qt/rcc/qrc_qcshaders_aa_init.cpp.o ${prefix}/lib/objects-Debug/CanvasPainter_resources_5/.qt/rcc/qrc_qcshaders_aat_init.cpp.o ${prefix}/lib/objects-Debug/CanvasPainter_resources_6/.qt/rcc/qrc_qcshaders_sc_init.cpp.o ${prefix}/lib/objects-Debug/CanvasPainter_resources_7/.qt/rcc/qrc_qcshaders_sct_init.cpp.o ${prefix}/lib/objects-Debug/CanvasPainter_resources_8/.qt/rcc/qrc_qcshaders_aass_init.cpp.o ${prefix}/lib/objects-Debug/CanvasPainter_resources_9/.qt/rcc/qrc_qcshaders_aasst_init.cpp.o ${prefix}/lib/objects-Debug/CanvasPainter_resources_10/.qt/rcc/qrc_qcshaders_aasc_init.cpp.o ${prefix}/lib/objects-Debug/CanvasPainter_resources_11/.qt/rcc/qrc_qcshaders_aasct_init.cpp.o ${prefix}/lib/objects-Debug/CanvasPainter_resources_12/.qt/rcc/qrc_qcshaders_aasssc_init.cpp.o ${prefix}/lib/objects-Debug/CanvasPainter_resources_13/.qt/rcc/qrc_qcshaders_aasssct_init.cpp.o ${libdir}/QtCanvas2D.framework/QtCanvas2D_debug -F${libdir} -framework QtCanvasPainter -framework QtQuick -framework QtQmlMeta -framework QtQmlModels -framework QtQmlWorkerScript -framework QtOpenGL -framework QtWidgets -framework QtGui -framework OpenGLES -framework ImageIO -framework CoreGraphics -framework QuartzCore -lQt6BundledHarfbuzz_debug -framework CoreText -lQt6BundledFreetype_debug -lQt6BundledLibpng_debug -framework Metal -framework QtQml -framework QtNetwork -framework QtCore -framework IOKit -framework Foundation -framework UniformTypeIdentifiers -lm -lQt6BundledPcre2_debug -framework MobileCoreServices -framework UIKit -framework CoreFoundation -framework Security -lz -framework CFNetwork -lresolv -framework Network
+Cflags: -I${includedir} -I${includedir}/QtCanvas2D -DQT_CANVAS2D_LIB
+Requires: QtCanvas2D

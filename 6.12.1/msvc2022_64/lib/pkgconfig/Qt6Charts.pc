@@ -1,0 +1,14 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6Charts
+Description: Qt6Charts module
+Version: 6.12.1
+Libs: -L${libdir} -lQt6Charts
+Cflags: -I${includedir} -I${includedir}/QtCharts -DQT_CHARTS_LIB
+Requires: Qt6Core Qt6Gui Qt6Widgets Qt6OpenGL Qt6OpenGLWidgets
