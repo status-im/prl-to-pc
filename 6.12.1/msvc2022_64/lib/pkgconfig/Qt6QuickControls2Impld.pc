@@ -1,0 +1,13 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6QuickControls2Impld
+Description: Qt6QuickControls2Impld module
+Version: 6.12.1
+Libs: -L${libdir} -lQt6QuickControls2Impld
+Cflags: -I${includedir} -I${includedir}/QtQuickControls2Impld -DQT_QUICKCONTROLS2IMPLD_LIB

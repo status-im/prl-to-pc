@@ -1,0 +1,14 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: QtPrintSupport_debug
+Description: QtPrintSupport_debug module
+Version: 6.12.1
+Libs: -L${libdir} -lQtPrintSupport_debug ${prefix}/lib/objects-Debug/PrintSupport_resources_1/.qt/rcc/qrc_qprintdialog_init.cpp.o ${prefix}/lib/objects-Debug/PrintSupport_resources_2/.qt/rcc/qrc_qprintdialog1_init.cpp.o ${prefix}/lib/objects-Debug/Widgets_resources_1/.qt/rcc/qrc_qstyle_init.cpp.o ${prefix}/lib/objects-Debug/Widgets_resources_2/.qt/rcc/qrc_qstyle1_init.cpp.o ${prefix}/lib/objects-Debug/Widgets_resources_3/.qt/rcc/qrc_qstyle_fusion_init.cpp.o ${prefix}/lib/objects-Debug/Widgets_resources_4/.qt/rcc/qrc_qmessagebox_init.cpp.o ${prefix}/lib/objects-Debug/Gui_resources_1/.qt/rcc/qrc_qpdf_init.cpp.o ${prefix}/lib/objects-Debug/Gui_resources_2/.qt/rcc/qrc_gui_shaders_init.cpp.o ${libdir}/QtPrintSupport.framework/QtPrintSupport_debug -F${libdir} -framework QtWidgets -framework QtGui -framework QtCore -framework IOKit -framework UniformTypeIdentifiers -lm -lQt6BundledPcre2_debug -framework MobileCoreServices -framework OpenGLES -framework ImageIO -framework CoreFoundation -framework CoreGraphics -framework QuartzCore -framework Foundation -lQt6BundledHarfbuzz_debug -framework CoreText -framework UIKit -lQt6BundledFreetype_debug -lQt6BundledLibpng_debug -lz -framework Metal
+Cflags: -I${includedir} -I${includedir}/QtPrintSupport -DQT_PRINTSUPPORT_LIB
+Requires: QtPrintSupport

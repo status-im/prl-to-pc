@@ -1,0 +1,14 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: QtLottieVectorImageGenerator
+Description: QtLottieVectorImageGenerator module
+Version: 6.12.1
+Libs: -L${libdir} -lQtLottieVectorImageGenerator ${prefix}/qml/Qt/labs/lottieqt/objects-Release/Lottie_resources_1/.qt/rcc/qrc_qmake_Qt_labs_lottieqt_init.cpp.o ${prefix}/qml/Qt/labs/lottieqt/VectorImageHelpers/objects-Release/LottieVectorImageHelpers_resources_1/.qt/rcc/qrc_qmake_Qt_labs_lottieqt_VectorImageHelpers_init.cpp.o ${libdir}/QtLottieVectorImageGenerator.framework/QtLottieVectorImageGenerator -F${libdir} -framework QtLottie -framework QtQuickVectorImage -framework QtQuickVectorImageGenerator -framework QtQuickShapes -framework QtSvg -framework QtLottieVectorImageHelpers -framework QtQuickTimeline -framework QtQuick -framework QtQmlMeta -framework QtQmlModels -framework QtQmlWorkerScript -framework QtOpenGL -framework QtGui -framework OpenGLES -framework ImageIO -framework CoreGraphics -framework QuartzCore -lQt6BundledHarfbuzz -framework CoreText -lQt6BundledFreetype -lQt6BundledLibpng -framework Metal -framework QtQml -framework QtNetwork -framework QtCore -framework IOKit -framework Foundation -framework UniformTypeIdentifiers -lm -lQt6BundledPcre2 -framework MobileCoreServices -framework UIKit -framework CoreFoundation -framework Security -lz -framework CFNetwork -lresolv -framework Network
+Cflags: -I${includedir} -I${includedir}/QtLottieVectorImageGenerator -DQT_LOTTIEVECTORIMAGEGENERATOR_LIB
+Requires: QtLottieVectorImageGenerator

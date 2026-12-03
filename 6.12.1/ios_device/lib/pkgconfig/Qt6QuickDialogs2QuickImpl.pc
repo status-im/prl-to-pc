@@ -1,0 +1,14 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6QuickDialogs2QuickImpl
+Description: Qt6QuickDialogs2QuickImpl module
+Version: 6.12.1
+Libs: -F${libdir} -framework QtQuickDialogs2QuickImpl -framework QtCore -framework QtGui -framework QtQuick -framework QtQml -framework QtQuickControls2Impl -framework QtQuickDialogs2Utils -framework QtQuickTemplates2
+Cflags: -F${libdir} -I${includedir} -I${libdir}/QtQuickDialogs2QuickImpl.framework/Headers -DQT_QUICKDIALOGS2QUICKIMPL_LIB
+Requires: Qt6Core Qt6Gui Qt6Quick Qt6Qml Qt6QuickControls2Impl Qt6QuickDialogs2Utils Qt6QuickTemplates2

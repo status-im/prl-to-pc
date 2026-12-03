@@ -1,0 +1,14 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6Quick3DSpatialAudio
+Description: Qt6Quick3DSpatialAudio module
+Version: 6.12.1
+Libs: -F${libdir} -framework QtQuick3DSpatialAudio -framework QtSpatialAudio -framework QtQuick3D -framework QtMultimediaQuick
+Cflags: -F${libdir} -I${includedir} -I${libdir}/QtQuick3DSpatialAudio.framework/Headers -DQT_QUICK3DSPATIALAUDIO_LIB
+Requires: Qt6SpatialAudio Qt6Quick3D Qt6MultimediaQuick

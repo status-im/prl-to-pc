@@ -1,0 +1,14 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6QmlDom
+Description: Qt6QmlDom module
+Version: 6.12.1
+Libs: -L${libdir} -lQt6QmlDom ${prefix}/lib/objects-Release/QmlCompiler_resources_1/.qt/rcc/qrc_builtins_init.cpp.o ${prefix}/qml/QML/objects-Release/Qml_resources_1/.qt/rcc/qrc_qmake_QML_init.cpp.o -lQt6QmlDom -lQt6QmlToolingSettings -F${libdir} -framework QtQmlCompiler -framework QtQml -framework QtNetwork -framework Security -framework CFNetwork -lresolv -framework Network -lQt6QmlToolingSettings -framework QtCore -lz -framework IOKit -framework CoreFoundation -framework Foundation -framework UniformTypeIdentifiers -lm -lQt6BundledPcre2 -framework MobileCoreServices -framework UIKit
+Cflags: -I${includedir} -I${includedir}/QtQmlDom -DQT_QMLDOM_LIB
+Requires: Qt6QmlDom Qt6QmlToolingSettings

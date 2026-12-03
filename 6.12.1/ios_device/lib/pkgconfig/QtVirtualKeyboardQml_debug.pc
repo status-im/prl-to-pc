@@ -1,0 +1,14 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: QtVirtualKeyboardQml_debug
+Description: QtVirtualKeyboardQml_debug module
+Version: 6.12.1
+Libs: -L${libdir} -lQtVirtualKeyboardQml_debug ${prefix}/qml/QtQuick/VirtualKeyboard/objects-Debug/VirtualKeyboardQml_resources_1/.qt/rcc/qrc_qmake_QtQuick_VirtualKeyboard_init.cpp.o ${prefix}/qml/QtQuick/VirtualKeyboard/objects-Debug/VirtualKeyboardQml_resources_2/.qt/rcc/qrc_VirtualKeyboardQml_raw_qml_0_init.cpp.o ${prefix}/qml/QtQuick/VirtualKeyboard/Core/objects-Debug/VirtualKeyboard_resources_1/.qt/rcc/qrc_qmake_QtQuick_VirtualKeyboard_Core_init.cpp.o ${libdir}/QtVirtualKeyboardQml.framework/QtVirtualKeyboardQml_debug -F${libdir} -framework QtVirtualKeyboard -framework QtQuick -framework QtQmlMeta -framework QtQmlModels -framework QtQmlWorkerScript -framework QtOpenGL -framework QtGui -framework OpenGLES -framework ImageIO -framework CoreGraphics -framework QuartzCore -lQt6BundledHarfbuzz_debug -framework CoreText -lQt6BundledFreetype_debug -lQt6BundledLibpng_debug -framework Metal -framework QtQml -framework QtNetwork -framework Security -framework CFNetwork -lresolv -framework Network -framework QtCore -lz -framework IOKit -framework CoreFoundation -framework Foundation -framework UniformTypeIdentifiers -lm -lQt6BundledPcre2_debug -framework MobileCoreServices -framework UIKit
+Cflags: -I${includedir} -I${includedir}/QtVirtualKeyboardQml -DQT_VIRTUALKEYBOARDQML_LIB
+Requires: QtVirtualKeyboardQml

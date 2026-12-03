@@ -1,0 +1,13 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6PdfQuickd
+Description: Qt6PdfQuickd module
+Version: 6.140.0
+Libs: -L${libdir} -lQt6PdfQuickd
+Cflags: -I${includedir} -I${includedir}/QtPdfQuickd -DQT_PDFQUICKD_LIB

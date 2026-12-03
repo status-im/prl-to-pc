@@ -1,0 +1,14 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6StateMachine_arm64-v8a
+Description: Qt6StateMachine_arm64-v8a module
+Version: 6.12.1
+Libs: -L${libdir} -lQt6StateMachine_arm64-v8a -lQt6Gui_arm64-v8a -lQt6Core_arm64-v8a -llog -pthread -lGLESv2 -lEGL
+Cflags: -I${includedir} -I${includedir}/QtStateMachine -DQT_STATEMACHINE_LIB
+Requires: Qt6Gui_arm64-v8a Qt6Core_arm64-v8a

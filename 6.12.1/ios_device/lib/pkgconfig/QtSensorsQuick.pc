@@ -1,0 +1,14 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: QtSensorsQuick
+Description: QtSensorsQuick module
+Version: 6.12.1
+Libs: -L${libdir} -lQtSensorsQuick ${prefix}/qml/QtSensors/objects-Release/SensorsQuick_resources_1/.qt/rcc/qrc_qmake_QtSensors_init.cpp.o ${libdir}/QtSensorsQuick.framework/QtSensorsQuick -F${libdir} -framework QtSensors -framework QtQml -framework QtNetwork -framework QtCore -framework IOKit -framework Foundation -framework UniformTypeIdentifiers -lm -lQt6BundledPcre2 -framework MobileCoreServices -framework UIKit -framework CoreFoundation -framework Security -lz -framework CFNetwork -lresolv -framework Network
+Cflags: -I${includedir} -I${includedir}/QtSensorsQuick -DQT_SENSORSQUICK_LIB
+Requires: QtSensorsQuick

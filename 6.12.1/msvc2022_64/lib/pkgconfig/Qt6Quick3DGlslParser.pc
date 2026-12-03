@@ -1,0 +1,13 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6Quick3DGlslParser
+Description: Qt6Quick3DGlslParser module
+Version: 6.12.1
+Libs: -L${libdir} -lQt6Quick3DGlslParser
+Cflags: -I${includedir} -I${includedir}/QtQuick3DGlslParser -DQT_QUICK3DGLSLPARSER_LIB

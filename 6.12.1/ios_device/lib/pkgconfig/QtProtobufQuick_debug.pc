@@ -1,0 +1,14 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: QtProtobufQuick_debug
+Description: QtProtobufQuick_debug module
+Version: 6.12.1
+Libs: -L${libdir} -lQtProtobufQuick_debug ${prefix}/qml/QtProtobuf/objects-Debug/ProtobufQuick_resources_1/.qt/rcc/qrc_qmake_QtProtobuf_init.cpp.o ${libdir}/QtProtobufQuick.framework/QtProtobufQuick_debug -F${libdir} -framework QtQuick -framework QtQmlMeta -framework QtQmlModels -framework QtQmlWorkerScript -framework QtOpenGL -framework QtGui -framework OpenGLES -framework ImageIO -framework CoreGraphics -framework QuartzCore -lQt6BundledHarfbuzz_debug -framework CoreText -lQt6BundledFreetype_debug -lQt6BundledLibpng_debug -framework Metal -framework QtProtobuf -framework QtQml -framework QtNetwork -framework QtCore -framework IOKit -framework Foundation -framework UniformTypeIdentifiers -lm -lQt6BundledPcre2_debug -framework MobileCoreServices -framework UIKit -framework CoreFoundation -framework Security -lz -framework CFNetwork -lresolv -framework Network
+Cflags: -I${includedir} -I${includedir}/QtProtobufQuick -DQT_PROTOBUFQUICK_LIB
+Requires: QtProtobufQuick

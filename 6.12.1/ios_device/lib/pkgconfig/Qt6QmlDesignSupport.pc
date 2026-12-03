@@ -1,0 +1,14 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6QmlDesignSupport
+Description: Qt6QmlDesignSupport module
+Version: 6.12.1
+Libs: -F${libdir} -framework QtQmlDesignSupport -framework QtCore -framework QtQml
+Cflags: -F${libdir} -I${includedir} -I${libdir}/QtQmlDesignSupport.framework/Headers -DQT_QMLDESIGNSUPPORT_LIB
+Requires: Qt6Core Qt6Qml

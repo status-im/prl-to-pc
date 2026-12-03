@@ -1,0 +1,13 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6QmlDom
+Description: Qt6QmlDom module
+Version: 6.12.1
+Libs: -L${libdir} -lQt6QmlDom ${libdir}/Qt6QmlToolingSettings.lib ${libdir}/Qt6QmlCompiler.lib ${libdir}/Qt6Qml.lib ${libdir}/Qt6Network.lib ${libdir}/Qt6Core.lib -lmpr -luserenv -lws2_32 -lshell32
+Cflags: -I${includedir} -I${includedir}/QtQmlDom -DQT_QMLDOM_LIB

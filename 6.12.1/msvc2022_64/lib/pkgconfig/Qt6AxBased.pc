@@ -1,0 +1,13 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6AxBased
+Description: Qt6AxBased module
+Version: 6.12.1
+Libs: -L${libdir} -lQt6AxBased ${libdir}/Qt6Widgetsd.lib ${libdir}/Qt6Guid.lib ${libdir}/Qt6Cored.lib -lmpr -luserenv -ld3d11 -ldxgi -ldxguid -ld3d12 -ladvapi32 -lgdi32 -lole32 -loleaut32 -luser32
+Cflags: -I${includedir} -I${includedir}/QtAxBased -DQT_AXBASED_LIB

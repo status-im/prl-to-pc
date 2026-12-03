@@ -1,0 +1,14 @@
+prefix=@@QT_PREFIX@@
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/libexec
+libdir=${prefix}/lib
+includedir=${prefix}/include
+host_bins=${prefix}/bin
+
+Name: Qt6Quick3DSpatialAudio_arm64-v8a
+Description: Qt6Quick3DSpatialAudio_arm64-v8a module
+Version: 6.12.1
+Libs: -L${libdir} -lQt6Quick3DSpatialAudio_arm64-v8a -lQt6SpatialAudio_arm64-v8a -lQt6Multimedia_arm64-v8a -lQt6Gui_arm64-v8a -lGLESv2 -lEGL -lQt6Network_arm64-v8a -lQt6Core_arm64-v8a -llog -pthread
+Cflags: -I${includedir} -I${includedir}/QtQuick3DSpatialAudio -DQT_QUICK3DSPATIALAUDIO_LIB
+Requires: Qt6SpatialAudio_arm64-v8a Qt6Multimedia_arm64-v8a Qt6Gui_arm64-v8a Qt6Network_arm64-v8a Qt6Core_arm64-v8a
